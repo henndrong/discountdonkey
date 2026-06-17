@@ -12,6 +12,8 @@ required_files=(
   "privacy.html"
   "styles.css"
   "assets/discountdonkey.png"
+  "assets/ss1.png"
+  "assets/ss2.png"
 )
 
 for file in "${required_files[@]}"; do
@@ -38,9 +40,16 @@ for command in "/wishlist add" "/wishlist list" "/wishlist remove" "/wishlist cl
   }
 done
 
-for phrase in "one shared Steam deal wishlist" "never creates channels" "midnight" "Steam region"; do
+for phrase in "SUPER DUMBED DOWN GUIDE EASY TO FOLLOW!!" "one shared Steam deal wishlist" "never creates channels" "midnight" "Steam region"; do
   grep -q "$phrase" "$root/faq.html" || {
     echo "FAQ page is missing: $phrase"
+    exit 1
+  }
+done
+
+for screenshot in "assets/ss1.png" "assets/ss2.png" "Adding an alert thread" "Wishlist item on sale"; do
+  grep -q "$screenshot" "$root/screenshots.html" || {
+    echo "Screenshots page is missing: $screenshot"
     exit 1
   }
 done
