@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Frequently asked questions about DiscountDonkey.">
+    <title>FAQ | DiscountDonkey</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="DiscountDonkey home">
+        <span class="brand-mark">DD</span>
+        <span>DiscountDonkey</span>
+      </a>
+      <nav class="top-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="commands.html">Commands</a>
+        <a href="screenshots.html">Screenshots</a>
+        <a aria-current="page" href="faq.html">FAQ</a>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-heading">
+        <p class="eyebrow">Support</p>
+        <h1>FAQ</h1>
+        <p>Answers for server staff and members using DiscountDonkey in Discord.</p>
+      </section>
+
+      <section class="faq-list">
+        <article>
+          <h2>How do I add DiscountDonkey to my server?</h2>
+          <p>Use the invite button on the home page, choose your server, and approve the requested permissions.</p>
+        </article>
+        <article>
+          <h2>Does DiscountDonkey need administrator permissions?</h2>
+          <p>
+            No. It needs View Channels, Send Messages, Send Messages in Threads, and Use Slash Commands.
+          </p>
+        </article>
+        <article>
+          <h2>What does DiscountDonkey track?</h2>
+          <p>
+            Each Discord server gets one shared Steam deal wishlist. Members can add games, list tracked games,
+            remove individual games, or clear the wishlist.
+          </p>
+        </article>
+        <article>
+          <h2>Where are sale alerts posted?</h2>
+          <p>
+            Server staff choose one existing text channel, existing thread, or existing forum post with the alerts
+            commands. DiscountDonkey never creates channels, threads, or forum posts.
+          </p>
+        </article>
+        <article>
+          <h2>When does DiscountDonkey check for deals?</h2>
+          <p>
+            DiscountDonkey scans once per day at midnight using the timezone configured for that Discord server.
+          </p>
+        </article>
+        <article>
+          <h2>How many alert messages are posted?</h2>
+          <p>
+            DiscountDonkey posts one alert message for each newly detected discounted game on the server wishlist.
+          </p>
+        </article>
+        <article>
+          <h2>Can different servers use different settings?</h2>
+          <p>
+            Yes. DiscountDonkey is multi-server, so each Discord server has its own wishlist, alert destination,
+            timezone, and Steam region.
+          </p>
+        </article>
+        <article>
+          <h2>Which Steam prices does it use?</h2>
+          <p>
+            Prices are checked using the Steam region configured with <code>/settings steam-region</code>.
+          </p>
+        </article>
+        <article>
+          <h2>Can I test the alert destination?</h2>
+          <p>
+            Yes. Use <code>/alerts test</code> after setting a channel or thread to confirm alerts can be posted.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>&copy; 2026 DiscountDonkey</span>
+      <nav aria-label="Legal links">
+        <a href="terms.html">Terms and Conditions</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </footer>
+  </body>
+</html>

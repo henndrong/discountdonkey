@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="DiscountDonkey Discord bot commands.">
+    <title>Commands | DiscountDonkey</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="DiscountDonkey home">
+        <span class="brand-mark">DD</span>
+        <span>DiscountDonkey</span>
+      </a>
+      <nav class="top-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a aria-current="page" href="commands.html">Commands</a>
+        <a href="screenshots.html">Screenshots</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-heading">
+        <p class="eyebrow">Command reference</p>
+        <h1>Commands</h1>
+        <p>
+          DiscountDonkey helps each Discord server manage one shared Steam deal wishlist and one configured
+          alert destination.
+        </p>
+      </section>
+
+      <section class="command-list" aria-label="DiscountDonkey commands">
+        <article class="command-row">
+          <code>/wishlist add</code>
+          <div>
+            <h2>Add a Steam game</h2>
+            <p>Add a Steam game to the server's shared wishlist so it can be checked for future discounts.</p>
+          </div>
+        </article>
+        <article class="command-row">
+          <code>/wishlist list</code>
+          <div>
+            <h2>View the wishlist</h2>
+            <p>Show the Steam games currently tracked by your Discord server.</p>
+          </div>
+        </article>
+        <article class="command-row">
+          <code>/wishlist remove</code>
+          <div>
+            <h2>Remove one game</h2>
+            <p>Remove a specific Steam game from the server wishlist.</p>
+          </div>
+        </article>
+        <article class="command-row">
+          <code>/wishlist clear</code>
+          <div>
+            <h2>Clear the wishlist</h2>
+            <p>Remove every game from the server wishlist when the community wants to start fresh.</p>
+          </div>
+        </article>
+        <article class="command-row">
+          <code>/alerts set-channel</code>
+          <div>
+            <h2>Post alerts in a channel</h2>
+            <p>Choose an existing text channel where Steam sale alerts should be posted.</p>
+          </div>
+        </article>
+        <article class="command-row">
+          <code>/alerts set-thread</code>
+          <div>
+            <h2>Post alerts in a thread</h2>
+            <p>Choose an existing thread or forum post as the alert destination.</p>
+          </div>
+        </article>
+        <article class="command-row">
+          <code>/alerts show</code>
+          <div>
+            <h2>Check alert settings</h2>
+            <p>Show the current alert destination configured for this Discord server.</p>
+          </div>
+        </article>
+        <article class="command-row">
+          <code>/alerts test</code>
+          <div>
+            <h2>Send a test alert</h2>
+            <p>Confirm DiscountDonkey can post to the configured channel, thread, or forum post.</p>
+          </div>
+        </article>
+        <article class="command-row">
+          <code>/settings timezone</code>
+          <div>
+            <h2>Set scan timezone</h2>
+            <p>Choose the server timezone used for the daily midnight sale scan.</p>
+          </div>
+        </article>
+        <article class="command-row">
+          <code>/settings steam-region</code>
+          <div>
+            <h2>Set Steam region</h2>
+            <p>Choose the Steam store region used when checking prices and discounts.</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>&copy; 2026 DiscountDonkey</span>
+      <nav aria-label="Legal links">
+        <a href="terms.html">Terms and Conditions</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" role="img" aria-labelledby="title desc">
+  <title id="title">DiscountDonkey mascot placeholder</title>
+  <desc id="desc">A simple placeholder badge for the DiscountDonkey mascot.</desc>
+  <rect width="420" height="420" rx="48" fill="#f6f8fb"/>
+  <circle cx="210" cy="210" r="154" fill="#f5b82e"/>
+  <path d="M135 163c-27-44-33-80-19-93 16-14 54 14 84 61" fill="#805400"/>
+  <path d="M285 163c27-44 33-80 19-93-16-14-54 14-84 61" fill="#805400"/>
+  <path d="M112 204c0-69 44-116 98-116s98 47 98 116v40c0 57-41 96-98 96s-98-39-98-96z" fill="#8f6325"/>
+  <path d="M139 227c0-51 31-86 71-86s71 35 71 86v24c0 41-29 70-71 70s-71-29-71-70z" fill="#f2d19a"/>
+  <circle cx="173" cy="203" r="12" fill="#1f2430"/>
+  <circle cx="247" cy="203" r="12" fill="#1f2430"/>
+  <ellipse cx="193" cy="260" rx="12" ry="16" fill="#1f2430"/>
+  <ellipse cx="227" cy="260" rx="12" ry="16" fill="#1f2430"/>
+  <path d="M180 294c18 14 42 14 60 0" fill="none" stroke="#1f2430" stroke-width="10" stroke-linecap="round"/>
+  <path d="M91 120l41 32M329 120l-41 32" stroke="#1f2430" stroke-width="14" stroke-linecap="round"/>
+  <rect x="128" y="50" width="164" height="54" rx="16" fill="#3f6fd9"/>
+  <text x="210" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#fff">SAVE</text>
+</svg>
